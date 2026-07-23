@@ -6,7 +6,7 @@ import "./src/database/db.js"
 import tareasRouter from './src/routes/tareas.routes.js';
 
 const app = express()
-const PORT = 3001
+const PORT = 3002
 
 app.use(cors())
 app.use(express.json())
